@@ -1,0 +1,44 @@
+{
+  "name": "siebly-sdk-repro-skills",
+  "version": "0.1.0",
+  "description": "Generate redacted GitHub issue drafts and keyless market repros for ten Siebly SDKs.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.14"
+  },
+  "bin": {
+    "siebly-repro": "dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "skills"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "tsc",
+    "lint": "biome check src test scripts",
+    "test": "npm run build && node --test test/*.test.mjs",
+    "test:live": "npm run build && node dist/live.js",
+    "verify:package": "node scripts/verify-package.mjs",
+    "prepare": "npm run build"
+  },
+  "dependencies": {
+    "@siebly/htx-api": "1.2.1",
+    "@siebly/hyperliquid-api": "1.2.0",
+    "@siebly/kraken-api": "1.3.1",
+    "binance": "3.9.0",
+    "bitget-api": "3.4.1",
+    "bybit-api": "4.10.2",
+    "coinbase-api": "1.6.0",
+    "gateio-api": "1.9.0",
+    "kucoin-api": "2.8.1",
+    "okx-api": "3.4.0"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.12",
+    "@types/node": "22.20.8",
+    "nock": "14.0.17",
+    "typescript": "5.9.3"
+  }
+}
