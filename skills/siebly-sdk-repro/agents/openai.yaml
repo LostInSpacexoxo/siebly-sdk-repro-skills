@@ -1,0 +1,4 @@
+interface:
+  display_name: "Siebly SDK Repro"
+  short_description: "Reduce a failed SDK call to a safe GitHub issue draft"
+  default_prompt: "Use $siebly-sdk-repro to turn this SDK failure into a redacted issue draft."

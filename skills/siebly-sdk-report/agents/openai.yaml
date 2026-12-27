@@ -1,0 +1,4 @@
+interface:
+  display_name: "Siebly SDK Report"
+  short_description: "Collect SDK versions and redacted failure details"
+  default_prompt: "Use $siebly-sdk-report to summarize my SDK environment and error offline."
